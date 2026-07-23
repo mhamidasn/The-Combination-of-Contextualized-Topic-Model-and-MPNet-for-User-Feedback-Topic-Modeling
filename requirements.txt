@@ -54,7 +54,8 @@ pandas==2.1.0
 parso==0.8.3
 pathy==0.10.1
 pickleshare==0.7.5
-Pillow==9.5.0
+# Pillow==9.5.0
+Pillow
 platformdirs==3.10.0
 preshed==3.0.8
 prompt-toolkit==3.0.39
